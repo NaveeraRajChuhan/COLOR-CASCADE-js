@@ -410,7 +410,9 @@ function startGame() {
     score = 0;
     combo = 0;
     level = 1;
-    timeLeft = 3.0;
+
+    // ---------------------------------------- time limit--------------------------------------
+    timeLeft = 50.0;
     gameActive = true;
     
     // Update displays
